@@ -1,0 +1,22 @@
+| Test Case ID | Name | Description | Requirement ID |
+|--------------|------|-------------|----------------|
+|    TC_01     | testAddRecipe() | Verify that only three recipes may be added to the Coffee Maker | R_02 |
+|    TC_02     | testAddDuplicateRecipe() | Verify that each recipe name must be unique in the recipe list | R_02 |
+|    TC_03     | testDeleteRecipe() | Verify that deleted recipe has gone from the Coffee Maker | R_03 |
+|    TC_04     | testDeleteRecipeWhenRecipeBookIsEmpty() | Verify that error not occur when try to delete recipe from empty book, but return null instead | R_03 |
+|    TC_05     | testDeleteRecipeWithNegativeIndexRecipeToDelete() | Verify that error not occur when try to delete recipe with negive index target, but return null instead  | R_03 |
+|    TC_06     | testDeleteRecipeWithOutOfBoundIndexRecipeToDelete() | Verify that error not occur when try to delete recipe with out of bound index target, but return null instead  | R_03 |
+|    TC_07     | testEditRecipe() | Verify that when user enter the new recipe information (Recipe object). A recipe name may not be changed | R_04 |
+|    TC_08     | testEditRecipeWhenRecipeBookIsEmpty() | Verify that error not occur when try to edit recipe from empty book, but return null instead | R_04 |
+|    TC_09     | testEditRecipeWithNegativeIndexRecipeToEdit() | Verify that error not occur when try to edit recipe with negive index target, but return null instead | R_04 |
+|    TC_10     | testEditRecipeWithOutOfBoundIndexRecipeToEdit() | Verify that error not occur when try to delete recipe with out of bound index target, but return null instead | R_04 |
+|    TC_11     | testAddInventory() | Verify that can add inventory with well-formed quantities (positive integer)| R_05 |
+|    TC_12     | testAddInventoryException() | Verify that we get an error (InventoryException) when we add inventory with malformed quantities (i.e., a negative quantity and a non-numeric string) | R_05 |
+|    TC_13     | testCheckInventory() | Verify that the units of each item in the inventory are displayed | R_06 |
+|    TC_14     | testMakeCoffeePaidMoreThanPrice() | Verify that we get the correct change back when we paying more than beverage cost | R_07 |
+|    TC_15     | testMakeCoffeePaidEqualPrice() | Verify that we will not receive any change when we paying equal to beverage cost | R_07 |
+|    TC_16     | testMakeCoffeePaidLessThanPrice() | Verify that we get the money back when we paying less than beverage cost | R_07 |
+|    TC_17     | testMakeCoffeeWithNegativeIndexRecipeToPurchase() | Verify that error not occur when try to buy the beverage with negive index target, but we get the money back instead. | R_07 |
+|    TC_18     | testMakeCoffeeWithOutOfBoundRecipeToPurchase() | Verify that error not occur when try to buy the beverage with out of bound index target, but we get the money back instead. | R_07 |
+|    TC_19     | testMakeCoffeeWhenInventoryNotEnough() | Verify that we get the money back. if the coffee maker has no ingredient enough | R_07 |
+|    TC_20     | testCheckInventoryWhenPurchaseBeverage() | Verify that when the user purchase beverage the ingredient in inventory should decrease with require ingredient in recipe | R_07 |
