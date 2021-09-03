@@ -20,7 +20,7 @@
 |    TC_18     | testMakeCoffeeWithOutOfBoundRecipeToPurchase() | Verify that error not occur when try to buy the beverage with out of bound index target, but we get the money back instead. | R_07 |
 |    TC_19     | testMakeCoffeeWhenInventoryNotEnough() | Verify that we get the money back. if the coffee maker has no ingredient enough | R_07 |
 |    TC_20     | testCheckInventoryWhenPurchaseBeverage() | Verify that when the user purchase beverage the ingredient in inventory should decrease with require ingredient in recipe | R_07 |
-|    TC_21     | testMakeCoffeeWithNullRecipe() | Verify that when select the null recipe return the money back | |
+|    TC_21     | testMakeCoffeeWithNullRecipe() | Verify that when select the null recipe return the money back | R_07 |
 |    TC_22     | testSetChocolate() | Try to set chocolate with various value (negative, zero, positive) | |
 |    TC_23     | testAddChocolateWithNotNumber() | Passing string that can't convert to int to addChocolate() | |
 |    TC_24     | testAddChocolateWithNegativeNumber() | Passing negative value to addChocolate() | |
