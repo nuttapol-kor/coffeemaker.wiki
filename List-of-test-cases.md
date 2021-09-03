@@ -20,3 +20,22 @@
 |    TC_18     | testMakeCoffeeWithOutOfBoundRecipeToPurchase() | Verify that error not occur when try to buy the beverage with out of bound index target, but we get the money back instead. | R_07 |
 |    TC_19     | testMakeCoffeeWhenInventoryNotEnough() | Verify that we get the money back. if the coffee maker has no ingredient enough | R_07 |
 |    TC_20     | testCheckInventoryWhenPurchaseBeverage() | Verify that when the user purchase beverage the ingredient in inventory should decrease with require ingredient in recipe | R_07 |
+|    TC_21     | testMakeCoffeeWithNullRecipe() | Verify that when select the null recipe return the money back | |
+|    TC_22     | testSetChocolate() | Try to set chocolate with various value (negative, zero, positive) | |
+|    TC_23     | testAddChocolateWithNotNumber() | Passing string that can't convert to int to addChocolate() | |
+|    TC_24     | testAddChocolateWithNegativeNumber() | Passing negative value to addChocolate() | |
+|    TC_25     | testAddChocolateWithPositiveNumber() | Passing positive value to addChocolate() | |
+|    TC_26     | testSetCoffee() | Try to set coffee with various value (negative, zero, positive) | |
+|    TC_27     | testAddCoffeeWithNotNumber() | Passing string that can't convert to int to addCoffee() | |
+|    TC_28     | testAddCoffeeWithNegativeNumber() | Passing negative value to addCoffee() | |
+|    TC_29     | testAddCoffeeWithPositiveNumber() | Passing positive value to addCoffee() | |
+|    TC_30     | testSetMilk() | Try to set milk with various value (negative, zero, positive) | |
+|    TC_31     | testAddMilkWithNotNumber() | Passing string that can't convert to int to addMilk() | |
+|    TC_32     | testAddMilkWithNegativeNumber() | Passing negative value to addMilk() | |
+|    TC_33     | testAddMilkWithPositiveNumber() | Passing positive value to addMilk() | |
+|    TC_34     | testSetSugar() | Try to set sugar with various value (negative, zero, positive) | |
+|    TC_35     | testAddSugarWithNotNumber() | Passing string that can't convert to int to addSugar() | |
+|    TC_36     | testAddSugarWithNegativeNumber() | Passing negative value to addSugar() | |
+|    TC_37     | testAddSugarWithPositiveNumber() | Passing positive value to addSugar() | |
+|    TC_38     | testEnoughIngredientsWithHardRecipe() | If some ingredient in inventory is not enough to make the coffee, it should return false, otherwise is true | |
+
