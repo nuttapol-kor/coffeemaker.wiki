@@ -38,4 +38,26 @@
 |    TC_36     | testAddSugarWithNegativeNumber() | Passing negative value to addSugar() | |
 |    TC_37     | testAddSugarWithPositiveNumber() | Passing positive value to addSugar() | |
 |    TC_38     | testEnoughIngredientsWithHardRecipe() | If some ingredient in inventory is not enough to make the coffee, it should return false, otherwise is true | |
+|    TC_39     | testSetChocolateWithNotNumber() | Given a string that cannot convert to a number to setAmtChocolate() then raise an error. | |
+|    TC_40     | testSetChocolateWithNegativeNumber() | Given a negative number to setAmtChocolate() then raise an error | |
+|    TC_41     | testSetChocolateWithPositiveNumber() | Given a position number to setAmtChocolate() | |
+|    TC_42     | testSetCoffeeWithNotNumber() | Given a string that cannot convert to a number to setAmtCoffee() then raise an error | |
+|    TC_43     | testSetCoffeeWithNegativeNumber() | Given a negative number to setAmtCoffee() then raise an error | |
+|    TC_44     | testSetCoffeeWithPositiveNumber() | Given a position number to setAmtCoffee() | |
+|    TC_45     | testSetMilkWithNotNumber() | Given a string that cannot convert to a number to setAmtMilk() | |
+|    TC_46     | testSetMilkWithNegativeNumber() | Given a negative number to setAmtMilk() then raise an error | |
+|    TC_47     | testSetMilkWithPositiveNumber() | Given a positive number to setAmtMilk() | |
+|    TC_48     | testSetSugarWithNotNumber() | Given a string that cannot convert to a number to setAmtSugar() then raise an error | |
+|    TC_49     | testSetSugarWithNegativeNumber() | Given a negative number to setAmtSugar() | |
+|    TC_50     | testSetSugarWithPositiveNumber() | Given a positive number to setAmtSugar() | |
+|    TC_51     | testSetPriceWithNotNumber() | Given a string that cannot convert to a number to setPrice() then raise an error | |
+|    TC_52     | testSetPriceWithNegativeNumber() | Given a negative number to setPrice() then raise an error | |
+|    TC_53     | testSetPriceWithPositiveNumber() | Given a positive number to setPrice() | |
+|    TC_54     | testSetNameWithNull() | Given a null to setName() | |
+|    TC_55     | testSetNameWithString() | Given a command name as a String to setName() | |
+|    TC_56     | testToString() | Test toString() that show properly | |
+|    TC_57     | testHashCode() | If recipe is equal hashCode will be the same, if it's not hashCode between two Recipe is different | |
+|    TC_58     | testEqualButNotTheSameClass() | Given string object to compare with Recipe object | |
+|    TC_59     | testEqualWithNameNull() | Test equal with recipe name is null | |
+
 
