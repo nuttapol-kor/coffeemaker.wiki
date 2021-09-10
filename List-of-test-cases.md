@@ -59,5 +59,10 @@
 |    TC_57     | testHashCode() | If recipe is equal hashCode will be the same, if it's not hashCode between two Recipe is different | |
 |    TC_58     | testEqualButNotTheSameClass() | Given string object to compare with Recipe object | |
 |    TC_59     | testEqualWithNameNull() | Test equal with recipe name is null | |
-
+|    TC_60     | testPurchaseBeverageEnoughIngredientEnoughMoneyByMock() | Test make coffee when has enough ingredient and has enough money | |
+|    TC_61     | testPurchaseBeverageEnoughIngredientNotEnoughMoneyByMock() | Test make coffee when has enough ingredient but not has enough money | |
+|    TC_62     | testPurchaseBeverageNotEnoughIngredientEnoughMoneyByMock() | Test make coffee when ingredient not enough but has enough money | |
+|    TC_63     | testPurchaseBeverageNotEnoughIngredientNotEnoughMoneyByMock() | Test make coffee when ingredient and money not enough | |
+|    TC_64     | testInventoryWhenPurchaseBeverageByMock() | When user purchase beverage the ingredient in inventory should decrease with require ingredient in recipe | |
+|    TC_65     | testNumberOfTimeGetMethodCalled() | verify that the getAmtChocolate(), getAmtCoffee(), getAmtMilk(), and getPrice() methods are being called once for the selected recipe and zero times for the other recipes | |
 
